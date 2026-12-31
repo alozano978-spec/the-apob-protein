@@ -1,3 +1,7 @@
+> ## IMPROVED VERSION — 2026-12-31
+>
+> The fold has been corrected: previously a 128-base hash compression, it is now a length-preserving HYBRID DIMENSIONAL SPIRAL FOLD with the content-address hash applied after. All 13 strands, hashes, and the Bitcoin anchor (ChainLock SHA-256 + STARDUST DASH + OTS) have been regenerated and re-anchored as of 2026-12-31.
+
 # APOB — measured, folded, released
 
 **APOB** (NP_000375.2) is apolipoprotein B-100 — the sole protein of LDL,
