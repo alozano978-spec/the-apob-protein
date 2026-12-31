@@ -94,19 +94,19 @@ biology to cooperate.
 
 | product | kind | bases | spectral gap (λ₂) | SHA-256 (first 16) |
 |---|---|---|---|---|
-| The Working Code | working | 128 | +0.187 | 4065cc636afdb547 |
-| The Core | strand | 20,088 | +0.029 | f4426ab3dd09faaf |
-| The Fold | strand | 224 | +0.155 | fd128147807e91de |
-| The Biology | strand | 20,096 | +0.039 | 94215183463f760f |
-| The Signal | strand | 20,096 | +0.039 | d5931fbda249997e |
-| The Dark Matter | strand | 20,096 | +0.039 | cded8b612301f7ba |
-| The Hidden Rhythm | reading | — | — | a650d89d6ef67ac1 |
-| The Shape | reading | — | — | 6f784eb3b4823f6c |
-| The Stability | reading | — | — | 8f31489583c4b797 |
-| The Switch | reading | — | — | 964eb6397689c9aa |
-| The Message | reading | — | — | 7231965e53c24813 |
-| The Spectrum | reading | — | — | 6be5b01fdee9daa1 |
-| The Winding | reading | — | — | 608a2cdea955e196 |
+| The Core | strand | 20088 | +0.029 | 28182b30b9fe3831 |
+| The Fold | strand | 52827 | +0.550 | f35cf2ed1aba4f7f |
+| The Biology | strand | 20096 | +0.039 | d370087cd6737d0a |
+| The Signal | strand | 20096 | +0.039 | 8088b8177e8be771 |
+| The Dark Matter | strand | 20096 | +0.039 | 59c2b01595430adb |
+| The Working Code | working | 952 | -0.006 | 44db3db007340a0c |
+| The Hidden Rhythm | reading | 844 | -0.104 | 40ade22ba0a1009a |
+| The Shape | reading | 272 | +0.021 | 29be45380fb3c839 |
+| The Stability | reading | 260 | -0.017 | bec45496f23631dd |
+| The Switch | reading | 428 | +0.109 | 79ea53158e808dc6 |
+| The Message | reading | 308 | -0.135 | 4fd32d726630d5d1 |
+| The Spectrum | reading | 276 | -0.084 | ac266ba2e7c2b547 |
+| The Winding | reading | 444 | +0.051 | 0a3a03451fab5e83 |
 
 The base strand (`apob_base.dna`) measures **−0.085**; all six folded products
 measure positive. The seven readings are measurements of the same strand —
@@ -126,7 +126,7 @@ via OpenTimestamps. The proof file `hashes.txt.ots` is included in this
 repository, so anyone can independently verify that these bytes existed at the
 moment of anchoring.
 
-- File digest (sha256): `fdd13a081584e7df25720929c99175bba346ebecebd98fb89e8eee528cd3558e`
+- File digest (sha256): `8832a55d69dc282e0354466f69e4f77e164a1380b1910f15f8783ee85b235a9f`
 - Verify: `ots verify hashes.txt.ots`
 
 This release is the **result** of a proprietary folding pipeline. The strands
